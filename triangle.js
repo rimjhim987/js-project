@@ -8,5 +8,5 @@ function printTriangle(rows) {
   }
 } 
 
-const numRows = parseInt(prompt("Enter the number of rows for the triangle: "));
-printTriangle(numRows);
+const numRowsTriangle = parseInt(prompt("Enter the number of rows for the triangle: "));
+printTriangle(numRowsTriangle);
