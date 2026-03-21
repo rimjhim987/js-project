@@ -1,0 +1,43 @@
+body{
+    background-color: yellowgreen;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    height: 100vh;
+    margin-left: 220px;
+
+}
+h1{
+    color: black;
+    text-align: center;
+}
+.count{
+    box-shadow:0 4px 8px rgba(0,0,0,0.1) ;
+    border-radius:8px ;
+    width: 90%;
+    max-width: 500px;
+}
+
+textarea{
+    width: 100%;
+    background-color: yellow;
+    height: 25rem;
+    width: 50rem;
+    padding: 10px;
+    font-size: 18px;
+
+}
+.container{
+    border-radius: 8px;
+    align-items: center;
+    font-size: 12px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+#character{
+    font-weight: bold;
+}
+#words{
+    font-weight: bold;
+}
